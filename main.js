@@ -108,7 +108,7 @@ const ROLES = {
     chip: "Video Editor in Amman, Jordan",
     tag: "Edits, motion graphics and post-production that stop the scroll — from raw footage to final export.",
     lead: "I'm a video editor from Amman who turns raw footage into edits people actually watch — ads, lessons, podcasts, events and short films.",
-    body: "From setting up studios and filming to editing, motion graphics, VFX and final export, I run the full post-production pipeline in Premiere Pro, After Effects and Media Encoder — and use AI tools to speed up e-learning edits.",
+    body: "From setting up studios and filming to editing, motion graphics, VFX and final export, I run the full post-production pipeline in Premiere Pro, After Effects and Media Encoder — and use AI tools to edit faster and make every cut look better. Some videos are made entirely with AI, characters included.",
     focus: ["Post-production", "Motion graphics", "Podcast & studio", "E-learning video", "Short film"],
     stats: [["EDITING", 95], ["MOTION", 90], ["FILMMAKING", 90]],
     sections: ["work"], videos: [28, 1, 2, 27, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 26],
