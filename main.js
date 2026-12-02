@@ -60,7 +60,9 @@ const DESIGNS = [
 /* Career timeline — standard international job titles */
 const QUESTS = [
   { id: "jo", live: true, date: "2026 – Present", title: "On-Camera Talent & Video Editor", org: "Jo Academy",
-    points: ["Appears on camera as on-camera talent for Jo Academy", "Edits interactive educational lessons using AI tools and animation to boost engagement and learning"] },
+    points: ["Official on-camera news presenter for JO ACADEMY",
+             "Lead two educational programs end to end, from content writing to editing: \u201cAkher Al Akhbar\u201d (Latest News) and \u201cMa\u2019a Al Taleb\u201d (With the Student)",
+             "Video editor in the production department"] },
   { id: "film", live: false, date: "2026", title: "Filmmaker — Director & Editor",
     org: 'Freelance · Short film “<span lang="ar">30 ثانية</span>”',
     points: ["Directed and produced a short film across pre-production, shooting and post-production", "Created visual effects, motion graphics and the final edit for cinematic storytelling"] },
