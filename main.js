@@ -169,7 +169,7 @@ const ROLES = {
     lead: "I'm a digital content creator from Amman who takes content from idea to post — shooting, editing, designing and presenting it myself.",
     body: "I create daily visual content and ads for brands and digital platforms, film events, present on camera and design the visuals around it — with a marketing mindset so every post is made to perform.",
     stats: [["MARKETING", 95], ["CONTENT", 90], ["EDITING", 95]],
-    sections: ["spotlight", "work"], videos: [28, 6, 7, 27, 12, 8, 9, 10, 18, 19, 22, 23, 24, 25],
+    sections: ["spotlight", "work"], videos: [6, 7, 12, 8, 9, 10, 18, 19, 22, 23, 24, 25],
     jobs: ["jo", "hisas", "ghiras", "meta"],
     skills: ["Content Creation", "Marketing", "Photography", "Video Editing"],
     tools: ["Premiere Pro", "Photoshop", "Lightroom", "After Effects"],
