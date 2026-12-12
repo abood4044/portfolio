@@ -37,6 +37,8 @@ const VIDEOS = [
   V("podcast-edit.mp4",         "Podcast Edit · Meta Stars",  "PODCAST",     "edit", { wide: true }),
   V("maa-al-talib.mp4",         "مع الطالب — Student Talk",    "ON CAMERA",   "camera"),
   V("maa-al-talib-2.mp4",       "مع الطالب — كيف دراستك؟",     "ON CAMERA",   "camera"),
+  V("maa-al-talib-3.mp4",       "مع الطالب — 5 نصائح للدراسة",  "ON CAMERA",   "camera"),
+  V("maa-al-talib-4.mp4",       "مع الطالب — ارسمها وافهمها",   "ON CAMERA",   "camera"),
 ];
 
 // menswear modeling photoshoot of Abdullah
@@ -110,7 +112,7 @@ const ROLES = {
     lead: "I'm a video editor from Amman who turns raw footage into edits people actually watch — ads, lessons, podcasts, events and short films.",
     body: "From setting up studios and filming to editing, motion graphics, VFX and final export, I run the full post-production pipeline in Premiere Pro, After Effects and Media Encoder — and use AI tools to edit faster and make every cut look better. Some videos are made entirely with AI, characters included.",
     stats: [["EDITING", 95], ["MOTION", 90], ["FILMMAKING", 90]],
-    sections: ["work"], videos: [28, 1, 2, 27, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 26],
+    sections: ["work"], videos: [29, 30, 28, 1, 2, 27, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 26],
     jobs: ["jo", "film", "hisas", "meta", "ghiras"],
     skills: ["Video Editing", "Film Making", "Adobe Programs"],
     tools: ["Premiere Pro", "After Effects", "Media Encoder"],
@@ -140,7 +142,7 @@ const ROLES = {
     lead: "I'm on-camera talent from Amman — I explain, act out characters and talk straight to the audience in short-form video.",
     body: "I appear on camera for Jo Academy's educational content and create on-camera videos for my personal Instagram — backed by acting, menswear modeling and a filmmaker's eye for how a shot should feel.",
     stats: [["ON CAMERA", 90], ["ACTING", 90], ["MODELING", 90]],
-    sections: ["spotlight", "work"], videos: [28, 1, 2, 27, 4, 5, 8, 9, 10],
+    sections: ["spotlight", "work"], videos: [29, 30, 28, 1, 2, 27, 4, 5, 8, 9, 10],
     jobs: ["jo", "film"],
     skills: ["Acting", "Modeling", "Content Creation", "Marketing"],
     tools: ["Premiere Pro", "After Effects"],
